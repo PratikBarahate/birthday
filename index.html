@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday My Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff6a88,#ff99ac,#ffd1dc);
+overflow:hidden;
+padding:20px;
+
+}
+
+.container{
+
+width:100%;
+max-width:420px;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(15px);
+border-radius:25px;
+padding:25px;
+text-align:center;
+color:white;
+box-shadow:0 20px 60px rgba(0,0,0,0.4);
+
+}
+
+.photo{
+
+width:180px;
+height:180px;
+border-radius:50%;
+overflow:hidden;
+margin:auto;
+border:5px solid white;
+box-shadow:0 0 30px white;
+animation:float 4s infinite;
+
+}
+
+.photo img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+@keyframes float{
+
+0%{transform:translateY(0)}
+50%{transform:translateY(-12px)}
+100%{transform:translateY(0)}
+
+}
+
+.title{
+
+font-family:'Great Vibes',cursive;
+font-size:42px;
+margin-top:15px;
+
+}
+
+.message{
+
+font-size:16px;
+margin-top:10px;
+line-height:1.7;
+
+}
+
+button{
+
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4d6d;
+font-weight:bold;
+cursor:pointer;
+
+}
+
+.popup{
+
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%) scale(0);
+width:90%;
+max-width:350px;
+background:white;
+color:#444;
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+
+}
+
+.popup.show{
+transform:translate(-50%,-50%) scale(1);
+}
+
+svg{
+
+margin-top:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<div class="container">
+
+<div class="photo">
+<img src="wife.jpg">
+</div>
+
+<div class="title">Happy Birthday ❤️</div>
+
+<div class="message">
+
+To my beautiful wife ❤️  
+You are my happiness, my peace and my forever love.  
+Every moment with you is magical.  
+
+Happy Birthday to the most amazing woman in my life.
+
+</div>
+
+<button onclick="showLetter()">Open Love Letter 💌</button>
+
+<svg width="130" height="130">
+
+<rect x="20" y="70" width="90" height="40" rx="10" fill="#ff4d6d"/>
+<rect x="35" y="50" width="60" height="25" rx="8" fill="#ff8fab"/>
+<rect x="62" y="28" width="8" height="22" fill="white"/>
+
+<circle cx="66" cy="22" r="5" fill="orange">
+<animate attributeName="cy" values="22;15;22" dur="1s" repeatCount="indefinite"/>
+</circle>
+
+</svg>
+
+</div>
+
+<div class="popup" id="letter">
+
+<h2>My Love ❤️</h2>
+
+<p>
+
+You are the best thing that ever happened to me.  
+Your smile lights up my world.  
+I promise to always love you forever.
+
+Happy Birthday my queen 💖
+
+</p>
+
+<button onclick="closeLetter()">Close</button>
+
+</div>
+
+<script>
+
+function showLetter(){
+
+document.getElementById("letter").classList.add("show")
+
+}
+
+function closeLetter(){
+
+document.getElementById("letter").classList.remove("show")
+
+}
+
+</script>
+
+</body>
+</html>
